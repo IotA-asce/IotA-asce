@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="mneme - memory-centered cognition engine for lifelike androids">
+<style>
+  .title { font: 600 26px ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; fill: #e6edf3; }
+  .desc  { font: 400 13px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #8b98a8; }
+  .tag   { font: 500 11px ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; fill: #3fa7b8; }
+  .bar   { animation: squish 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .pulse { animation: pulse 2.8s ease-in-out infinite; }
+  @keyframes squish { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.55); } }
+  @keyframes pulse  { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+</style>
+<rect width="480" height="200" fill="#0b0f14"/>
+<rect x="0.5" y="0.5" width="479" height="199" fill="none" stroke="#1c2630"/>
+<text class="title" x="24" y="52">mneme</text>
+<text class="desc" x="24" y="92">memory-centered cognition engine</text><text class="desc" x="24" y="111">for lifelike androids.</text>
+<rect x="24" y="152" width="56" height="22" rx="4" fill="none" stroke="#22303c"/><text class="tag" x="31" y="167">python</text><rect x="88" y="152" width="77" height="22" rx="4" fill="none" stroke="#22303c"/><text class="tag" x="95" y="167">cognition</text><rect x="173" y="152" width="70" height="22" rx="4" fill="none" stroke="#22303c"/><text class="tag" x="180" y="167">robotics</text>
+<line x1="320" y1="60" x2="376" y2="92" stroke="#23414c" stroke-width="1"/><line x1="376" y1="92" x2="338" y2="128" stroke="#23414c" stroke-width="1"/><line x1="376" y1="92" x2="420" y2="58" stroke="#23414c" stroke-width="1"/><line x1="376" y1="92" x2="438" y2="118" stroke="#23414c" stroke-width="1"/><line x1="438" y1="118" x2="394" y2="152" stroke="#23414c" stroke-width="1"/><line x1="338" y1="128" x2="394" y2="152" stroke="#23414c" stroke-width="1"/><circle cx="320" cy="60" r="4" fill="#3fa7b8" fill-opacity="0.6"/><circle class="pulse" cx="376" cy="92" r="6" fill="#e8a849"/><circle cx="338" cy="128" r="4" fill="#3fa7b8" fill-opacity="0.6"/><circle cx="420" cy="58" r="4" fill="#3fa7b8" fill-opacity="0.6"/><circle cx="438" cy="118" r="4" fill="#3fa7b8" fill-opacity="0.6"/><circle cx="394" cy="152" r="4" fill="#3fa7b8" fill-opacity="0.6"/>
+</svg>
