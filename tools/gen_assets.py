@@ -111,7 +111,7 @@ def _tag(x, label):
     width = 14 + len(label) * 7
     svg = (
         f'<rect x="{x}" y="152" width="{width}" height="22" rx="4" '
-        f'fill="none" stroke="#22303c"/>'
+        f'fill="none" stroke="{BORDER}"/>'
         f'<text class="tag" x="{x + 7}" y="167">{label}</text>'
     )
     return svg, x + width + 8
