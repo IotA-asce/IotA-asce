@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="Biome-simulation - seeded 3D OpenGL ecosystem simulation">
+<style>
+  .title { font: 600 26px ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; fill: #e6edf3; }
+  .desc  { font: 400 13px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #8b98a8; }
+  .tag   { font: 500 11px ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; fill: #3fa7b8; }
+  .bar   { animation: squish 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .pulse { animation: pulse 2.8s ease-in-out infinite; }
+  @keyframes squish { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.55); } }
+  @keyframes pulse  { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+</style>
+<rect width="480" height="200" fill="#0b0f14"/>
+<rect x="0.5" y="0.5" width="479" height="199" fill="none" stroke="#1c2630"/>
+<text class="title" x="24" y="52">Biome-simulation</text>
+<text class="desc" x="24" y="92">seeded 3D OpenGL archipelago ecosystem -</text><text class="desc" x="24" y="111">8 species, Reynolds boids &amp; story chronicles.</text>
+<rect x="24" y="152" width="56" height="22" rx="4" fill="none" stroke="#1c2630"/><text class="tag" x="31" y="167">python</text><rect x="88" y="152" width="56" height="22" rx="4" fill="none" stroke="#1c2630"/><text class="tag" x="95" y="167">opengl</text><rect x="152" y="152" width="84" height="22" rx="4" fill="none" stroke="#1c2630"/><text class="tag" x="159" y="167">simulation</text>
+<path d="M 296 142 Q 332 104 368 128 T 456 112" fill="none" stroke="#23414c" stroke-width="1.4" stroke-opacity="0.8"/><path d="M 296 156 Q 344 124 388 144 T 456 132" fill="none" stroke="#3fa7b8" stroke-width="1.2" stroke-opacity="0.8"/><path d="M 296 168 Q 350 150 404 160 T 456 150" fill="none" stroke="#23414c" stroke-width="1.0" stroke-opacity="0.8"/><circle cx="326" cy="72" r="2.5" fill="#3fa7b8" style="animation-delay:0.00s"/><circle class="pulse" cx="344" cy="64" r="3.5" fill="#e8a849" style="animation-delay:0.35s"/><circle cx="364" cy="74" r="2.5" fill="#3fa7b8" style="animation-delay:0.70s"/><circle cx="386" cy="62" r="2.5" fill="#3fa7b8" style="animation-delay:1.05s"/><circle class="pulse" cx="412" cy="70" r="3.5" fill="#e8a849" style="animation-delay:1.40s"/><circle cx="434" cy="82" r="2.5" fill="#3fa7b8" style="animation-delay:1.75s"/>
+</svg>

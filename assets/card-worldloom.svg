@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="worldloom - event-sourced autonomous AI civilizations">
+<style>
+  .title { font: 600 26px ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; fill: #e6edf3; }
+  .desc  { font: 400 13px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #8b98a8; }
+  .tag   { font: 500 11px ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; fill: #3fa7b8; }
+  .bar   { animation: squish 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .pulse { animation: pulse 2.8s ease-in-out infinite; }
+  @keyframes squish { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.55); } }
+  @keyframes pulse  { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+</style>
+<rect width="480" height="200" fill="#0b0f14"/>
+<rect x="0.5" y="0.5" width="479" height="199" fill="none" stroke="#1c2630"/>
+<text class="title" x="24" y="52">worldloom</text>
+<text class="desc" x="24" y="92">event-sourced autonomous civilizations -</text><text class="desc" x="24" y="111">append-only SQLite ledger &amp; deterministic sim.</text>
+<rect x="24" y="152" width="84" height="22" rx="4" fill="none" stroke="#1c2630"/><text class="tag" x="31" y="167">typescript</text><rect x="116" y="152" width="56" height="22" rx="4" fill="none" stroke="#1c2630"/><text class="tag" x="123" y="167">sqlite</text><rect x="180" y="152" width="56" height="22" rx="4" fill="none" stroke="#1c2630"/><text class="tag" x="187" y="167">agents</text>
+<line x1="316" y1="78" x2="368" y2="58" stroke="#23414c" stroke-width="1.2"/><line x1="368" y1="58" x2="420" y2="74" stroke="#23414c" stroke-width="1.2"/><line x1="316" y1="78" x2="342" y2="126" stroke="#23414c" stroke-width="1.2"/><line x1="342" y1="126" x2="398" y2="128" stroke="#23414c" stroke-width="1.2"/><line x1="368" y1="58" x2="398" y2="128" stroke="#23414c" stroke-width="1.2"/><line x1="420" y1="74" x2="446" y2="108" stroke="#23414c" stroke-width="1.2"/><line x1="398" y1="128" x2="446" y2="108" stroke="#23414c" stroke-width="1.2"/><circle cx="316" cy="78" r="4" fill="#3fa7b8" fill-opacity="0.7"/><circle class="pulse" cx="368" cy="58" r="5.5" fill="#e8a849" style="animation-delay:0.4s"/><circle cx="420" cy="74" r="4" fill="#3fa7b8" fill-opacity="0.7"/><circle cx="342" cy="126" r="4" fill="#3fa7b8" fill-opacity="0.7"/><circle class="pulse" cx="398" cy="128" r="5.5" fill="#e8a849" style="animation-delay:1.6s"/><circle cx="446" cy="108" r="4" fill="#3fa7b8" fill-opacity="0.7"/><rect x="310" y="156" width="14" height="4" rx="2" fill="#23414c"/><rect x="334" y="156" width="14" height="4" rx="2" fill="#23414c"/><rect x="358" y="156" width="14" height="4" rx="2" fill="#23414c"/><rect x="382" y="156" width="14" height="4" rx="2" fill="#23414c"/><rect x="406" y="156" width="14" height="4" rx="2" fill="#23414c"/><rect x="430" y="156" width="14" height="4" rx="2" fill="#23414c"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="oldhand - git-tracked engineering memory for coding agents">
+<style>
+  .title { font: 600 26px ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; fill: #e6edf3; }
+  .desc  { font: 400 13px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #8b98a8; }
+  .tag   { font: 500 11px ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; fill: #3fa7b8; }
+  .bar   { animation: squish 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .pulse { animation: pulse 2.8s ease-in-out infinite; }
+  @keyframes squish { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.55); } }
+  @keyframes pulse  { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+</style>
+<rect width="480" height="200" fill="#0b0f14"/>
+<rect x="0.5" y="0.5" width="479" height="199" fill="none" stroke="#1c2630"/>
+<text class="title" x="24" y="52">oldhand</text>
+<text class="desc" x="24" y="92">git-tracked institutional memory for agents -</text><text class="desc" x="24" y="111">ranked FTS5 retrieval over canonical markdown.</text>
+<rect x="24" y="152" width="56" height="22" rx="4" fill="none" stroke="#1c2630"/><text class="tag" x="31" y="167">python</text><rect x="88" y="152" width="91" height="22" rx="4" fill="none" stroke="#1c2630"/><text class="tag" x="95" y="167">sqlite-fts5</text><rect x="187" y="152" width="42" height="22" rx="4" fill="none" stroke="#1c2630"/><text class="tag" x="194" y="167">pypi</text>
+<rect x="306" y="56" width="76" height="8" rx="3" fill="#23414c"/><rect class="pulse" x="306" y="76" width="118" height="8" rx="3" fill="#e8a849" style="animation-delay:0.4s"/><rect x="306" y="96" width="94" height="8" rx="3" fill="#23414c"/><rect class="pulse" x="306" y="116" width="132" height="8" rx="3" fill="#e8a849" style="animation-delay:1.2s"/><rect x="306" y="136" width="84" height="8" rx="3" fill="#23414c"/><circle class="pulse" cx="448" cy="80" r="5" fill="#e8a849"/><circle cx="448" cy="120" r="4" fill="#3fa7b8" fill-opacity="0.7"/><line x1="424" y1="80" x2="443" y2="80" stroke="#3fa7b8" stroke-width="1.2" stroke-opacity="0.6"/><line x1="438" y1="120" x2="444" y2="120" stroke="#3fa7b8" stroke-width="1.2" stroke-opacity="0.6"/>
+</svg>

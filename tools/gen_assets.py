@@ -1,7 +1,8 @@
 """Generate the SVG assets for the profile README.
 
 Run:  python tools/gen_assets.py
-Outputs: assets/banner.svg, assets/card-echodraft.svg, assets/card-mneme.svg
+Outputs: assets/banner.svg, assets/card-echodraft.svg, assets/card-mneme.svg,
+         assets/card-oldhand.svg, assets/card-biome.svg, assets/card-worldloom.svg
 Deterministic (fixed seeds), stdlib only.
 """
 
@@ -199,12 +200,100 @@ def card_mneme() -> str:
     )
 
 
+def _oldhand_motif():
+    rows = [(306, 56, 76, False), (306, 76, 118, True), (306, 96, 94, False), (306, 116, 132, True), (306, 136, 84, False)]
+    parts = []
+    for i, (x, y, rw, hi) in enumerate(rows):
+        color = AMBER if hi else TEAL_DIM
+        cls = ' class="pulse"' if hi else ""
+        parts.append(
+            f'<rect{cls} x="{x}" y="{y}" width="{rw}" height="8" rx="3" fill="{color}"'
+            + (f' style="animation-delay:{i * 0.4:.1f}s"' if hi else "")
+            + "/>"
+        )
+    parts.append(f'<circle class="pulse" cx="448" cy="80" r="5" fill="{AMBER}"/>')
+    parts.append(f'<circle cx="448" cy="120" r="4" fill="{TEAL}" fill-opacity="0.7"/>')
+    parts.append(f'<line x1="424" y1="80" x2="443" y2="80" stroke="{TEAL}" stroke-width="1.2" stroke-opacity="0.6"/>')
+    parts.append(f'<line x1="438" y1="120" x2="444" y2="120" stroke="{TEAL}" stroke-width="1.2" stroke-opacity="0.6"/>')
+    return "".join(parts)
+
+
+def _biome_motif():
+    # Layered terrain ridge lines + flocking boids dots
+    ridges = [
+        ("M 296 142 Q 332 104 368 128 T 456 112", TEAL_DIM, "1.4"),
+        ("M 296 156 Q 344 124 388 144 T 456 132", TEAL, "1.2"),
+        ("M 296 168 Q 350 150 404 160 T 456 150", TEAL_DIM, "1.0"),
+    ]
+    parts = [f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{sw}" stroke-opacity="0.8"/>' for d, c, sw in ridges]
+    boids = [(326, 72, False), (344, 64, True), (364, 74, False), (386, 62, False), (412, 70, True), (434, 82, False)]
+    for i, (bx, by, hi) in enumerate(boids):
+        c = AMBER if hi else TEAL
+        cls = ' class="pulse"' if hi else ""
+        r = "3.5" if hi else "2.5"
+        parts.append(f'<circle{cls} cx="{bx}" cy="{by}" r="{r}" fill="{c}" style="animation-delay:{i * 0.35:.2f}s"/>')
+    return "".join(parts)
+
+
+def _worldloom_motif():
+    # Event ledger ticks feeding connected agent nodes
+    nodes = [(316, 78), (368, 58), (420, 74), (342, 126), (398, 128), (446, 108)]
+    edges = [(0, 1), (1, 2), (0, 3), (3, 4), (1, 4), (2, 5), (4, 5)]
+    parts = [
+        f'<line x1="{nodes[a][0]}" y1="{nodes[a][1]}" x2="{nodes[b][0]}" y2="{nodes[b][1]}" '
+        f'stroke="{TEAL_DIM}" stroke-width="1.2"/>'
+        for a, b in edges
+    ]
+    for i, (nx, ny) in enumerate(nodes):
+        if i in (1, 4):
+            parts.append(f'<circle class="pulse" cx="{nx}" cy="{ny}" r="5.5" fill="{AMBER}" style="animation-delay:{i * 0.4:.1f}s"/>')
+        else:
+            parts.append(f'<circle cx="{nx}" cy="{ny}" r="4" fill="{TEAL}" fill-opacity="0.7"/>')
+    for j in range(6):
+        lx = 310 + j * 24
+        parts.append(f'<rect x="{lx}" y="156" width="14" height="4" rx="2" fill="{TEAL_DIM}"/>')
+    return "".join(parts)
+
+
+def card_oldhand() -> str:
+    return _card_shell(
+        "oldhand - git-tracked engineering memory for coding agents",
+        "oldhand",
+        ["git-tracked institutional memory for agents -", "ranked FTS5 retrieval over canonical markdown."],
+        ["python", "sqlite-fts5", "pypi"],
+        _oldhand_motif(),
+    )
+
+
+def card_biome() -> str:
+    return _card_shell(
+        "Biome-simulation - seeded 3D OpenGL ecosystem simulation",
+        "Biome-simulation",
+        ["seeded 3D OpenGL archipelago ecosystem -", "8 species, Reynolds boids &amp; story chronicles."],
+        ["python", "opengl", "simulation"],
+        _biome_motif(),
+    )
+
+
+def card_worldloom() -> str:
+    return _card_shell(
+        "worldloom - event-sourced autonomous AI civilizations",
+        "worldloom",
+        ["event-sourced autonomous civilizations -", "append-only SQLite ledger &amp; deterministic sim."],
+        ["typescript", "sqlite", "agents"],
+        _worldloom_motif(),
+    )
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     for name, fn in [
         ("banner.svg", banner),
         ("card-echodraft.svg", card_echodraft),
         ("card-mneme.svg", card_mneme),
+        ("card-oldhand.svg", card_oldhand),
+        ("card-biome.svg", card_biome),
+        ("card-worldloom.svg", card_worldloom),
     ]:
         (OUT / name).write_text(fn(), encoding="utf-8")
         print("wrote", OUT / name)
